@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.shandrodan.fed-the-dog",
+  "name": "Who Fed the Dog?",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "A shared household log: one press records a meal, and the bar shows when the dog is due.",
+  "author": "shandrodan"
+}

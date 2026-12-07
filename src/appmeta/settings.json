@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "meals_per_day": {
+      "type": "integer",
+      "label": "Meals per day",
+      "description": "How many of the meal times below are used, from the first one.",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "step": 1
+    },
+    "meal_times": {
+      "type": "group",
+      "label": "Meal times (24 h, web UI only)",
+      "fields": {
+        "meal_1": { "type": "time", "label": "Meal 1", "default": "07:30" },
+        "meal_2": { "type": "time", "label": "Meal 2", "default": "18:00" },
+        "meal_3": { "type": "time", "label": "Meal 3", "default": "12:30" },
+        "meal_4": { "type": "time", "label": "Meal 4", "default": "21:00" }
+      }
+    },
+    "pet_name": {
+      "type": "string",
+      "label": "Pet's name (web UI only)",
+      "description": "Shown on the back screen.",
+      "default": "Dog",
+      "max_length": 16
+    },
+    "dog_icon": {
+      "type": "enum",
+      "label": "Dog icon",
+      "description": "The breed drawn beside the time on the front.",
+      "default": "labrador",
+      "options": [
+        { "value": "labrador", "label": "Labrador" },
+        { "value": "golden_retriever", "label": "Golden Retriever" },
+        { "value": "german_shepherd", "label": "German Shepherd" },
+        { "value": "french_bulldog", "label": "French Bulldog" },
+        { "value": "bulldog", "label": "Bulldog" },
+        { "value": "poodle", "label": "Poodle" },
+        { "value": "beagle", "label": "Beagle" },
+        { "value": "rottweiler", "label": "Rottweiler" },
+        { "value": "dachshund", "label": "Dachshund" },
+        { "value": "corgi", "label": "Corgi" },
+        { "value": "husky", "label": "Husky" },
+        { "value": "chihuahua", "label": "Chihuahua" }
+      ]
+    },
+    "people": {
+      "type": "group",
+      "label": "Who can feed",
+      "description": "Add a person by typing a name. Leave a slot empty to skip it; the first two are already filled. Someone is always last.",
+      "fields": {
+        "person_1": { "type": "string", "label": "Person 1", "default": "Person 1", "max_length": 12 },
+        "person_2": { "type": "string", "label": "Person 2", "default": "Person 2", "max_length": 12 },
+        "person_3": { "type": "string", "label": "Person 3 (optional)", "default": "", "max_length": 12 },
+        "person_4": { "type": "string", "label": "Person 4 (optional)", "default": "", "max_length": 12 },
+        "person_5": { "type": "string", "label": "Person 5 (optional)", "default": "", "max_length": 12 },
+        "person_6": { "type": "string", "label": "Person 6 (optional)", "default": "", "max_length": 12 },
+        "person_7": { "type": "string", "label": "Person 7 (optional)", "default": "", "max_length": 12 },
+        "person_8": { "type": "string", "label": "Person 8 (optional)", "default": "", "max_length": 12 }
+      }
+    },
+    "reminder": {
+      "type": "boolean",
+      "label": "Remind when overdue (LEDs blink)",
+      "default": false
+    }
+  }
+}
